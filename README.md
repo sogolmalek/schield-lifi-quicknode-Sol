@@ -5,8 +5,9 @@
 **Shield** is a Chrome extension that passively overlays real-time rug-pull
 risk scores on every Solana token across the web — and lets you **buy safe via
 cross-chain swap (LI.FI)** or **block dangerous trades via AI agent skill**.
-
+**"The first cross-chain swap that refuses to execute on a rug pull. Score < 30 → LI.FI never gets called."**
 Built for the [Solana Frontier Hackathon](https://colosseum.com).
+Runs in local host yet*
 
 ---
 
@@ -110,7 +111,7 @@ Recurring API enables rug-aware DCA.
 - **$0.01 USDC per scan** via x402 on Solana — primary revenue
 - **LI.FI integrator fee share** — scales with cross-chain swap volume
 - **Free tier**: 10 scans/day for 3 days
-- Revenue wallet: `A59AVvijPfVC62vxpWqHevgc5FEaQ6bEEmdvSdMYDebs`
+- Revenue wallet: `A59AVvijPfVC62vxpWqHevgc5FEaQ6bEEmdvSdMYDebs⛨ …`
 
 ---
 
