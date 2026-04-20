@@ -1,0 +1,149 @@
+/* ═══════════════════════════════════════════════
+   SHIELD — Content styles (badges + tooltip)
+   ═══════════════════════════════════════════════ */
+
+/* Mini inline badge — already styled inline in content.js via style="" */
+
+/* ── Rich tooltip (shown on hover of inline badge) ── */
+.shield-tip {
+  position: absolute;
+  z-index: 2147483646;
+  width: 300px;
+  background: #0d0f14;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6), 0 0 1px rgba(255, 255, 255, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  font-size: 12px;
+  color: #e4e7ef;
+  pointer-events: auto;
+  animation: shield-tip-in 0.12s ease;
+}
+
+@keyframes shield-tip-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.shield-tip-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.shield-tip-score {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.shield-tip-slash {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.3);
+  margin-left: 2px;
+}
+
+.shield-tip-verdict {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+.shield-tip-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 10px;
+}
+
+.shield-tip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.shield-tip-label {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.shield-tip-value {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 600;
+  font-size: 10px;
+}
+
+.shield-tip-pass { color: #34d399; }
+.shield-tip-fail { color: #ef4444; }
+.shield-tip-warn { color: #fbbf24; }
+
+.shield-tip-addr {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.3);
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 5px;
+  margin-bottom: 8px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.shield-tip-actions {
+  margin-bottom: 8px;
+}
+
+.shield-tip-buy {
+  width: 100%;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  transition: all 0.15s ease;
+  letter-spacing: 0.2px;
+}
+
+.shield-tip-buy:hover {
+  background: linear-gradient(135deg, #818cf8, #a78bfa);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
+}
+
+.shield-tip-buy-blocked {
+  background: #7f1d1d !important;
+  cursor: not-allowed;
+  opacity: 0.9;
+}
+
+.shield-tip-buy-blocked:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  background: #991b1b !important;
+}
+
+.shield-tip-footer {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.25);
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
